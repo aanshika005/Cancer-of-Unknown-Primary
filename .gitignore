@@ -1,0 +1,30 @@
+# Data (CC BY-NC-ND licence: do not redistribute raw data or derived tables)
+msk_impact_50k_2026/
+output/
+out_final/
+
+# Derived data and model outputs
+*.npy
+*.npz
+*.pkl
+*.csv
+*.tsv
+*.txt
+!requirements.txt
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Report drafts and slides (keep out of the code repo)
+*.docx
+*.pptx
+*.pdf
