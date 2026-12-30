@@ -1,9 +1,4 @@
 # How to run the project 
-
-Every code lives in `code`. Raw data: `msk_impact_50k_2026/`.
-All outputs go to `output` (created automatically). Paths are relative to the scripts, so no editing is needed.
-Run every command using Python 3 with numpy, pandas, scikit-learn.
-
 Do NOT commit raw data or any output tables to GitHub (data licence is CC BY-NC-ND). Code only.
 
 ## 1. Build features (about the slowest data step)
